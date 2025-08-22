@@ -1,0 +1,301 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 2fr 1.5fr 2fr;
+    grid-template-rows: 8vh;
+    place-items: center;
+    box-shadow: 0 10px 5px -3px red;
+}
+.h-logo{
+    width: 60%;
+}
+
+
+.navbar
+{
+ width: 100%;
+ height: 100%;
+ display: flex;
+ justify-content: space-around;
+ align-items: center;
+ list-style: none;
+ font-size: 1.3vw;
+ letter-spacing: 1px;
+}
+.customer-area
+{
+ width: 100%;
+ display: flex;
+ justify-content: center;
+ border-bottom: 1px solid rgba(0,0,0,0);
+}
+.customer-area > *
+{
+ margin: 2%;
+}
+
+.main-banner{
+    width: 100%;
+    height: 92vh;
+    background-image: url(https://cdn.27.ua/sc--media--prod/default/80/52/6e/80526e29-78b9-4f6e-a762-43233bb6cc26.png);
+    background-repeat: no-repeat;
+     display: flex;
+ flex-direction: column;
+ justify-content: space-around;
+ align-items: center;
+  }
+
+
+.headers
+{
+ z-index: 5;
+}
+.headers .header
+{
+ font-size: 8vw;
+ color: #0b0986;
+}
+.headers .sub-header
+{
+ font-size: 4vw;
+ color: #e6480a;
+ font-weight: 600;
+ text-align: center;
+}
+.main-banner .year
+{
+ font-size: 20vw;
+ color: rgba(4, 152, 179, 0.6);
+ position: absolute;
+}
+
+.main {
+width: 100%;
+height: 100vh;
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+grid-template-rows: repeat(4, 1fr);
+}
+
+.window1
+{
+ grid-row: 1 / 5;
+ grid-column: 1 / 3;
+ background-image: url("https://media.artcall.org/15595/md/md__650656.jpeg");
+}
+.window1:hover{
+    background-image: url("https://media.tenor.com/oHkLlh4X0cwAAAAM/suit-slideshow-man-in-suit-sitting.gif");
+}
+.window2
+{
+ grid-row: 1 / 3;
+ background-image: url("https://static1.funidelia.com/474164-f4_big/kostum-betvumen-dla-zinki.jpg");
+ transition: .3s;
+}
+.window2:hover{
+    background-image: url(https://i.pinimg.com/originals/98/e2/fd/98e2fde725f5395ab600c7feccc8d6f2.gif)
+}
+    
+.window3
+{
+ grid-row: 3/5;
+ background-image: url("https://ae01.alicdn.com/kf/HTB1xNY7cxSYBuNjSspjq6x73VXaa.jpg_640x640q90.jpg");
+}
+.window3:hover{
+    background-image: url("https://media.tenor.com/fVp3_04RHVwAAAAM/batman-superhero.gif")
+}
+.window4
+{
+ grid-row: 1 / 5;
+ background-image: url("https://luckyhumanoid.com/content/images/1/480x480l50nn0/90203657123919.jpeg");
+}
+.window4:hover{
+    background-image: url("https://i.pinimg.com/originals/5d/5f/a4/5d5fa45b5ccb785cdb0e504377d883db.gif")
+}
+
+.main > div
+{
+ margin: 8%;
+ background-size: cover;
+}
+
+.main > div
+{
+ margin: 8%;
+ background-size: cover;
+ display: flex;
+ justify-content: flex-start;
+ align-items: flex-start;
+ box-shadow: 0px 0px 10px lightgrey;
+}
+.main > div > .window-header
+{
+ font-size: 200%;
+ font-weight: 600;
+ background-color: rgba(255, 255, 255, 0.7);
+ padding: 3%;
+ pointer-events: none;
+ font-family: "Girassol", serif;
+ font-weight: 400;
+ font-style: normal;
+}
+
+.shop-header {
+
+height: 20%;
+font-size: 4vw;
+font-weight: 600;
+margin: 2% 0;
+}
+
+.brands-banner{
+    height: 10vh;
+    display: flex;
+    margin: 2% 0;
+    animation: bannermove 10s linear infinite;
+}
+
+.brands-banner img{
+    width: 100%;
+    height: 100%;
+    margin: 1% 8%;
+}
+
+
+.shop {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+  
+
+@keyframes bannermove {
+    from{
+        margin-right: -200vw;
+
+    }to{
+        margin-left: -300vw;
+    }
+}
+
+.shop-content{
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+}
+
+
+.item img{
+    height: 100%;
+}
+
+
+.item {
+    width: 75%;
+    height: 50vh;
+    margin: 15% 10%;
+    padding: 3%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0px 0px 20px gray;
+}
+
+.item:hover {
+    transform: rotate(-40deg) scale(1.2);
+z-index: 2;
+}
+
+
+@keyframes Black boy{
+from {
+  transforom: scale(0);  
+}
+to{
+    transform: scale(1) rotate(90deg);
+}
+
+}
+
+.item .name{
+display: none;
+width: 50%;
+font-size: 150%;
+text-align: center;
+font-weight: 600;
+transform: rotate(90deg);
+animation: show 0.5s;
+
+}
+
+.item:hover > .name{
+    display: block;
+}
+
+
+footer{
+    width: 100%;
+    height: 30vh;
+    background-color: rgb(143, 219, 20);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+footer .top-content{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: black;
+}
+
+footer .top-content ul {
+    list-style: none;
+    font-weight: 600;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+footer .line
+{
+width: 80%;
+border: 1px solid white;
+
+}
+
+footer .bottom-content
+{
+ width: 100%;
+}
+footer .bottom-content ul
+{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ list-style: none;
+ width: 25%;
+ margin: 0 auto;
+}
+footer .bottom-content i
+{
+ color: white;
+ font-size: 3vw;
+}
+
+
+
+
